@@ -1,7 +1,7 @@
 {
-  "jobId": "319eb802ed5f0d9f79ac9b5d",
-  "fingerprint": "f3058531740dad13e1b701d7f84e6bd267139bac5729a9430bc7ea6fd22692bb",
-  "sourceRevision": 297,
+  "jobId": "cf7d54eee4dce1587b8a8937",
+  "fingerprint": "e9baa76329f450f7abca4b3f580b6ca5f007ac44a5c64ad8329dd403dec164e9",
+  "sourceRevision": 299,
   "repository": "https://github.com/wenjunbian/wenjunbian.github.io",
   "url": "https://wenjunbian.github.io/",
   "files": [
@@ -19,20 +19,20 @@
     "website-data.json"
   ],
   "hashes": {
-    "index.html": "c680b54137b1da09695eb04feef8a810d7936379911b7666ce7c26431c1e7bdb",
+    "index.html": "065e83489e662f80e5b9031f47e617677ea3ae87a49b7ac3746829fe89e8b98c",
     "publications.html": "7cc7be359f5cefb8f7a11c7282b46bf9497d419c10667df76f81621c0d3acee9",
-    "ongoing-papers.html": "ae2e392524ae4219e2c9ccf1f71dbe5cb528f813d233ab36b7111f363b86c995",
+    "ongoing-papers.html": "5c22a30438fa39fc8793d95b0d4cb3b92fc36613f00fcbd30462b47237bb55bf",
     "conferences.html": "d0b577601d084839162bef94b16e066f9ec843e977aacb47688d37dc2c9e81cc",
     "awards.html": "b7a3200d3089aee3af157bb94c1f163ae524a68ae00352c3cfa639c604bb0c9d",
     "research-experience.html": "00497178e2f71b2fce5a248609299fb8cfa964ece8159743729b3ea2239436e8",
     "assets/site.css": "bd2b2cb52acd31cf85250d03add0615e7d1a006b196ed3c7648e73da51d1e937",
     "assets/site.js": "f63314c5613cf723e947205d437a02f0333d65829968d0a84ad4e6c9a4594e2a",
-    "assets/cv.pdf": "db1e8a1cbd0995688bbec52aacffe23158b4009785c0ea945f59f75dba1b32e2",
-    "website-data.json": "cc52865890d1362a8462c3afc2d82c1b060b8fafe1f33c605fe84e88c22f2544",
+    "assets/cv.pdf": "66c788655f8fdda82c188828b574365c3533ac71e653c3d594005983cba90291",
+    "website-data.json": "b2dc971601edb6e19eb77038a4207bd3217abe52ada175a876281dccc195cffa",
     "THIRD-PARTY-NOTICES.txt": "95f0f2f13e7780f16d4f1179dfab23199eeeed7da9489425a9dbe08e28b8c474",
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   "cvSource": "cv-board",
-  "cvRevision": 297,
-  "cvSha256": "db1e8a1cbd0995688bbec52aacffe23158b4009785c0ea945f59f75dba1b32e2"
+  "cvRevision": 299,
+  "cvSha256": "66c788655f8fdda82c188828b574365c3533ac71e653c3d594005983cba90291"
 }

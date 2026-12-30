@@ -1,7 +1,7 @@
 {
   "format": "cv-board-website",
   "schemaVersion": 1,
-  "sourceRevision": 297,
+  "sourceRevision": 299,
   "profile": {
     "fullName": "WENJUN BIAN",
     "websiteName": "Wenjun Bian",
@@ -297,17 +297,6 @@
           "year": "2025",
           "status": "Submitted",
           "reviewVenue": "Gender in Management",
-          "links": [],
-          "relatedIds": []
-        },
-        {
-          "id": "a396e28f-5e55-4d3e-97a1-1d42dbffb0a1",
-          "title": "Raised in the Storm: Affective Imprinting From Organizational Restructuring During Onboarding and Its Consequences for Employee Adaptation",
-          "featured": false,
-          "authors": "Guan, O., Fang, M., Bian, W., Zhang, M., & Liu, H.",
-          "year": "2026",
-          "status": "Preparing for Submission",
-          "targetJournal": "Journal of Applied Psychology",
           "links": [],
           "relatedIds": []
         },
